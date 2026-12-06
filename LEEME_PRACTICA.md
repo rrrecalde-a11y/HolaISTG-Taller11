@@ -22,3 +22,6 @@ Probar el marcador, compartir contacto y mapa en un dispositivo con las apps cor
 Si el taller es individual, realizar y explicar la implementación propia y declarar el apoyo de IA y los recursos de ejemplo según la guía del docente.
 
 Validación: se revisó la estructura del ZIP y los XML. No se compiló ni se ejecutó aquí Android Studio.
+
+## Prueba de reciclaje
+Activar pruebaReciclaje, recorrer las 24 filas, revisar Logcat y finalmente restaurar la lista de ocho dispositivos.
