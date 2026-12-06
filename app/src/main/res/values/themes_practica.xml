@@ -1,0 +1,47 @@
+<resources>
+    <style name="Theme.HolaISTG.Practica" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/teal</item>
+        <item name="colorPrimaryDark">@color/teal_dark</item>
+        <item name="colorAccent">@color/teal</item>
+        <item name="android:windowBackground">@color/surface</item>
+        <item name="android:statusBarColor">@color/surface</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/teal_dark</item>
+        <item name="android:colorBackground">@color/surface</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+    </style>
+
+    <style name="Widget.HolaISTG.Campo" parent="Widget.AppCompat.EditText">
+        <item name="android:minHeight">48dp</item>
+        <item name="android:background">@drawable/fondo_campo</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">8dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_secondary</item>
+    </style>
+
+    <style name="Widget.HolaISTG.Accion" parent="Widget.AppCompat.Button">
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">8dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="Widget.HolaISTG.Accion.Principal">
+        <item name="android:background">@drawable/fondo_accion_principal</item>
+        <item name="android:textColor">@android:color/white</item>
+    </style>
+
+    <style name="Widget.HolaISTG.Accion.Secundaria">
+        <item name="android:background">@drawable/fondo_accion_secundaria</item>
+        <item name="android:textColor">@color/teal</item>
+    </style>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_taller14">Taller 14 · Intents implícitos</string>
+    <string name="como_llegar_istg">Cómo llegar al ISTG</string>
+    <string name="compartir_contacto">Compartir contacto</string>
+    <string name="sin_app">No hay una aplicación disponible para esta acción.</string>
+</resources>

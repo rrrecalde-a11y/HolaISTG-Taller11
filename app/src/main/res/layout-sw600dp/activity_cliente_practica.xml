@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/surface"
+    android:paddingStart="24dp"
+    android:paddingEnd="24dp"
+    android:paddingTop="24dp"
+    android:paddingBottom="24dp"
+    tools:context=".ClientePracticaActivity">
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guiaCentro"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.5" />
+
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/nuevo_cliente"
+        android:textColor="@color/teal_dark"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/etNombre"
+        style="@style/Widget.HolaISTG.Campo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="12dp"
+        android:hint="@string/pista_nombre_cliente"
+        android:inputType="textPersonName"
+        android:autofillHints="personName"
+        app:layout_constraintWidth_max="440dp"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/guiaCentro"
+        app:layout_constraintTop_toBottomOf="@id/tvTitulo" />
+
+    <EditText
+        android:id="@+id/etTelefono"
+        style="@style/Widget.HolaISTG.Campo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="12dp"
+        android:hint="@string/pista_telefono"
+        android:inputType="phone"
+        android:autofillHints="phone"
+        app:layout_constraintWidth_max="440dp"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/guiaCentro"
+        app:layout_constraintTop_toBottomOf="@id/etNombre" />
+
+    <TextView
+        android:id="@+id/tvCiudad"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:labelFor="@id/spCiudad"
+        android:text="@string/ciudad"
+        android:textColor="@color/text_primary"
+        android:textSize="16sp"
+        app:layout_constraintStart_toStartOf="@id/guiaCentro"
+        app:layout_constraintBaseline_toBaselineOf="@id/spCiudad" />
+
+    <Spinner
+        android:id="@+id/spCiudad"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:layout_marginStart="8dp"
+        android:entries="@array/ciudades"
+        app:layout_constraintStart_toEndOf="@id/tvCiudad"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/etNombre" />
+
+    <CheckBox
+        android:id="@+id/cbActivo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:layout_marginStart="12dp"
+        android:checked="true"
+        android:text="@string/cliente_activo"
+        android:textColor="@color/text_primary"
+        app:layout_constraintStart_toStartOf="@id/guiaCentro"
+        app:layout_constraintTop_toBottomOf="@id/spCiudad" />
+
+    <Button
+        android:id="@+id/btnCancelar"
+        style="@style/Widget.HolaISTG.Accion.Secundaria"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="5dp"
+        android:text="@string/cancelar"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintStart_toStartOf="@id/guiaCentro"
+        app:layout_constraintEnd_toStartOf="@id/btnGuardar"
+        app:layout_constraintTop_toBottomOf="@id/cbActivo" />
+
+    <Button
+        android:id="@+id/btnGuardar"
+        style="@style/Widget.HolaISTG.Accion.Principal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="5dp"
+        android:text="@string/guardar"
+        app:layout_constraintStart_toEndOf="@id/btnCancelar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/btnCancelar" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

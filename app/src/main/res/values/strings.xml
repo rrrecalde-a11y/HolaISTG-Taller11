@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">HolaISTG</string>
+    <string name="titulo">HolaISTG</string>
+    <string name="pista_nombre">Ingrese nombre</string>
+    <string name="saludar">Saludar</string>
+    <string name="saludo_anonimo">Hola ISTG</string>
+    <string name="saludo_nombre">Hola, %1$s</string>
+    <string name="saludo_contador">%1$s (saludo #%2$d)</string>
+    <string name="abrir_ficha">Abrir ficha de cliente</string>
+    <string name="abrir_ficha_original">Ver diseño original (Antes)</string>
+<!-- Fragmento para res/values/strings.xml -->
+<string name="nuevo_cliente">Nuevo cliente</string>
+<string name="pista_nombre_cliente">Nombre o razón social</string>
+<string name="pista_telefono">Teléfono</string>
+<string name="ciudad">Ciudad</string>
+<string name="cliente_activo">Cliente activo</string>
+<string name="cancelar">Cancelar</string>
+<string name="guardar">Guardar</string>
+<string-array name="ciudades">
+    <item>Guayaquil</item>
+    <item>Durán</item>
+    <item>Samborondón</item>
+    <item>Daule</item>
+    <item>Milagro</item>
+</string-array>
+    <string name="titulo_contactos">Mis contactos</string>
+</resources>

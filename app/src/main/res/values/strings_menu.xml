@@ -1,0 +1,13 @@
+<resources>
+    <string name="menu_descripcion">Programación Móvil · Talleres integrados</string>
+    <string name="menu_saludo">Saludo y contador</string>
+    <string name="menu_cliente">Taller 8 · ConstraintLayout y prácticas</string>
+    <string name="menu_cliente_original">Taller 8 · Diseño inicial</string>
+    <string name="menu_practica">Práctica · Ficha con estilos</string>
+    <string name="menu_practica_original">Práctica · Diseño inicial</string>
+    <string name="menu_pendientes">Taller 10 · Pendientes (ListView)</string>
+    <string name="menu_dispositivos">Taller 11 · Dispositivos y libros</string>
+    <string name="menu_libros">Taller 11 · Libros (GridView)</string>
+    <string name="menu_contactos">Taller 12 · RecyclerView</string>
+    <string name="menu_contactos_grid">Taller 12 · Contactos (cuadrícula)</string>
+</resources>

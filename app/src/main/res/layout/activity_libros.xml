@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#151318" android:padding="8dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="#151318" android:padding="10dp" android:layout_marginBottom="4dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Biblioteca" android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold" android:gravity="center" />
+    </LinearLayout>
+    <GridView android:id="@+id/gvLibros" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:numColumns="auto_fit" android:columnWidth="140dp" android:stretchMode="columnWidth" android:horizontalSpacing="10dp" android:verticalSpacing="12dp" android:gravity="center" />
+    <Button android:id="@+id/btnVolver" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="10dp" android:background="#353239" android:backgroundTint="@null" app:backgroundTint="@null" android:text="Volver" android:textAllCaps="false" android:textColor="#FFFFFF" android:textSize="15sp" android:textStyle="normal" />
+</LinearLayout>
