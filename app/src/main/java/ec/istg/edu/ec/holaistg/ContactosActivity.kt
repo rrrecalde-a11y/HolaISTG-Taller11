@@ -3,6 +3,9 @@ package ec.istg.edu.ec.holaistg
 import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.net.Uri
+import androidx.core.widget.doAfterTextChanged
+import android.widget.EditText
+import android.widget.TextView
 import android.view.View
 import android.widget.Button
 import android.os.Bundle
@@ -26,7 +29,7 @@ class ContactosActivity : AppCompatActivity() {
         enableEdgeToEdge()
         setContentView(R.layout.activity_contactos)
 
-        // Conserva el margen del XML sin tapar la lista con las barras del sistema.
+
         val main = findViewById<android.view.View>(R.id.main)
         val margen = main.paddingLeft
         ViewCompat.setOnApplyWindowInsetsListener(main) { vista, insets ->
@@ -38,19 +41,22 @@ class ContactosActivity : AppCompatActivity() {
 
         val rv = findViewById<RecyclerView>(R.id.rvContactos)
 
-        // Prueba del profesor: cambia temporalmente esta línea a GridLayoutManager(this, 2).
         rv.layoutManager = LinearLayoutManager(this)
-        // Acceso adicional a la cuadrícula desde el menú unificado.
         if (intent.getBooleanExtra(EXTRA_GRID, false)) {
             rv.layoutManager = GridLayoutManager(this, 2)
         }
 
         val btnMapa = findViewById<Button>(R.id.btnMapa)
         val modoIntents = intent.getBooleanExtra(EXTRA_INTENTS, !intent.getBooleanExtra(EXTRA_GRID, false))
+        val directorio = if (modoIntents) Agenda.proveedores else Agenda.contactos
+        val titulo = findViewById<TextView>(R.id.tvTitulo)
+        val ayuda = findViewById<TextView>(R.id.ayudaContacto)
+        val pista = if (modoIntents) R.string.uso_proveedor else R.string.uso_clase
+        val encabezado = if (modoIntents) R.string.titulo_proveedor else R.string.titulo_clase
         if (modoIntents) {
             btnMapa.visibility = View.VISIBLE
             rv.adapter = ContactoAdapter(
-                Agenda.contactos,
+                directorio,
                 alMantener = { contacto ->
                     val compartir = Intent(Intent.ACTION_SEND).apply {
                         type = "text/plain"
@@ -82,9 +88,21 @@ class ContactosActivity : AppCompatActivity() {
             }
         } else {
             btnMapa.visibility = View.GONE
-            rv.adapter = ContactoAdapter(Agenda.contactos) { contacto ->
+            rv.adapter = ContactoAdapter(directorio) { contacto ->
                 Toast.makeText(this, contacto.nombre, Toast.LENGTH_SHORT).show()
             }
         }
+        val buscador = findViewById<EditText>(R.id.buscador)
+        fun filtrar(consulta: String) {
+            val texto = consulta.trim()
+            val resultados = directorio.filter {
+                it.nombre.contains(texto, ignoreCase = true) || it.telefono.contains(texto)
+            }
+            (rv.adapter as ContactoAdapter).mostrar(resultados)
+            titulo.text = getString(encabezado, resultados.size)
+            ayuda.setText(if (resultados.isEmpty()) R.string.sin_resultados else pista)
+        }
+        buscador.doAfterTextChanged { filtrar(it.toString()) }
+        filtrar(buscador.text.toString())
     }
 }

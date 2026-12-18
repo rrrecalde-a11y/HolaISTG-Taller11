@@ -7,7 +7,7 @@ import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 
 class ContactoAdapter(
-    private val datos: List<Contacto>,
+    private var datos: List<Contacto>,
     private val alMantener: ((Contacto) -> Unit)? = null,
     private val alTocar: (Contacto) -> Unit
 ) : RecyclerView.Adapter<ContactoAdapter.ContactoViewHolder>() {
@@ -37,6 +37,11 @@ class ContactoAdapter(
             holder.itemView.setOnLongClickListener(null)
             holder.itemView.isLongClickable = false
         }
+    }
+
+    fun mostrar(resultados: List<Contacto>) {
+        datos = resultados
+        notifyDataSetChanged()
     }
 
     override fun getItemCount(): Int = datos.size
