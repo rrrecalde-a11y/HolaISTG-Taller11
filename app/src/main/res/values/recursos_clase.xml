@@ -1,0 +1,12 @@
+<resources>
+    <string name="biblioteca_t11">Lecturas del curso</string>
+    <string name="lista_t11">Dispositivos de estudio</string>
+    <string name="buscar_persona">Buscar por nombre o teléfono</string>
+    <string name="uso_proveedor">Toca para abrir el marcador. Mantén pulsado para compartir.</string>
+    <string name="uso_clase">Toca una fila para ver el nombre.</string>
+    <string name="titulo_clase">Directorio de clase (%1$d)</string>
+    <string name="titulo_proveedor">Proveedores (%1$d)</string>
+    <string name="sin_resultados">Sin coincidencias. Prueba con otro nombre o número.</string>
+    <string name="equipo_duplicado">Este equipo ya está en el catálogo.</string>
+    <string name="precio_unitario">Precio por unidad · %1$s</string>
+</resources>

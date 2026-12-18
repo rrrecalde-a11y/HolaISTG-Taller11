@@ -1,0 +1,11 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="16dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="@string/lista_t11" android:textColor="@color/teal_dark"
+        android:textStyle="bold" android:textSize="21sp" android:paddingBottom="12dp"/>
+    <ListView android:id="@+id/lvEquipos" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" />
+    <Button android:id="@+id/btnLibros" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="@string/ver_libros_catalogo" />
+</LinearLayout>
