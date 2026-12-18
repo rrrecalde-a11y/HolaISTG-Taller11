@@ -4,12 +4,15 @@
         <activity android:name=".ClienteActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
         <activity android:name=".SaludoActivity" android:exported="false" />
         <activity android:name=".ClientePracticaActivity" android:exported="false" android:theme="@style/Theme.HolaISTG.Practica" android:windowSoftInputMode="adjustResize" />
-        <activity android:name=".PendientesActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
-        <activity android:name=".DispositivosActivity" android:exported="false" android:theme="@style/AppTheme" />
+        <activity android:name=".PendientesActivity" android:theme="@style/Theme.AppCompat.Light.NoActionBar" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ListaT11Activity" android:exported="false" android:theme="@style/Theme.HolaISTG.Practica" />
+        <activity android:name=".DispositivosActivity" android:exported="false" android:theme="@style/Theme.HolaISTG.Catalogo" />
         <activity android:name=".DetalleActivity" android:exported="false" android:theme="@style/AppTheme" />
         <activity android:name=".LibrosActivity" android:exported="false" android:theme="@style/AppTheme" />
         <!-- Permite ejecutar esta práctica directamente desde Android Studio. Solo contiene datos ficticios. -->
-        <activity android:name=".ContactosActivity" android:exported="true" />
+        <activity android:name=".ContactosActivity" android:theme="@style/Theme.HolaISTG.Practica" android:exported="true" />
+        <activity android:name=".MenuTaller15Activity" android:theme="@style/Theme.HolaISTG.Practica" android:exported="true" />
+        <activity android:name=".MenuActivity" android:exported="true" android:theme="@style/Theme.HolaISTG.Catalogo" />
         <activity android:name=".MainActivity" android:exported="true" android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

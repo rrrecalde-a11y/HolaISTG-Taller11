@@ -1,0 +1,11 @@
+Recalde · Programación Móvil · Talleres 10 al 16
+Abre esta carpeta en Android Studio. Usa JDK 17, SDK 35 e internet para sincronizar Gradle. Ejecuta app. El identificador de instalación es distinto para conservar el proyecto anterior.
+Esta es una adaptación de práctica de HolaISTG con ayuda de ChatGPT. Las plantillas incluidas son las del proyecto base. Usa tus propias evidencias y documenta el origen del código y los cambios realizados.
+
+10. Agenda de estudio. Agrega tareas con el botón o el teclado. Comprueba la validación de espacios y duplicados. Mantén pulsada una fila, confirma el borrado y pulsa Deshacer.
+11. En Dispositivos abre la ficha de un equipo y luego la biblioteca. La lista usa ListView y la biblioteca usa GridView. Toca una portada para consultar el autor.
+12. Elige lista o cuadrícula. Busca un nombre o parte del teléfono. Borra la búsqueda para ver el directorio completo.
+13. Abre Equipos del aula y toma una captura de las tarjetas. Toca un equipo para ver el detalle. Prueba Ver en cuadrícula en teléfono y tablet y gira la pantalla. Agrega un equipo y quita dos con pulsación larga. Comprueba el contador y los bordes de los dispositivos con pantalla grande. El historial de Git debe obtenerse del repositorio real.
+14. Elige un proveedor ficticio. Un toque abre el marcador y una pulsación larga permite compartir. El botón inferior busca el ISTG en el mapa. No hace falta efectuar llamadas.
+15. En la papelería alterna Clientes, Proveedores y Productos. Gira la pantalla, vuelve con Atrás y consulta Logcat con tag:FRAG.
+16. Abre Productos desde la barra inferior. Toca un útil y comprueba su precio. Vuelve y abre Proveedores desde el menú lateral. El gráfico está en res/navigation/nav_graph.xml.

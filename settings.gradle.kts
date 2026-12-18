@@ -12,5 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "HolaISTG"
+rootProject.name = "Recalde_10_al_16"
 include(":app")
