@@ -1,0 +1,8 @@
+<resources>
+    <string name="menu_taller15">Taller 15 · Papelería · Fragmentos</string>
+    <string name="nombre_negocio">Papelería del aula</string>
+    <string name="lema_negocio">Pedidos y útiles escolares</string>
+    <string name="clientes">Clientes</string>
+    <string name="proveedores">Proveedores</string>
+    <string name="productos">Productos</string>
+</resources>

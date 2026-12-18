@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent">
+    <androidx.fragment.app.FragmentContainerView android:id="@+id/encabezado"
+        android:name="ec.istg.edu.ec.holaistg.EncabezadoFragment" android:layout_width="0dp" android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+    <LinearLayout android:id="@+id/botones" android:layout_width="0dp" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:padding="4dp" app:layout_constraintTop_toBottomOf="@id/encabezado"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
+        <Button android:id="@+id/btnClientes" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:minHeight="48dp" android:textAllCaps="false" android:textSize="12sp"
+            android:text="@string/clientes" android:paddingStart="2dp" android:paddingEnd="2dp" />
+        <Button android:id="@+id/btnProveedores" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:minHeight="48dp" android:textAllCaps="false" android:textSize="12sp"
+            android:text="@string/proveedores" android:paddingStart="2dp" android:paddingEnd="2dp" />
+        <Button android:id="@+id/btnProductos" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:minHeight="48dp" android:textAllCaps="false" android:textSize="12sp"
+            android:text="@string/productos" android:paddingStart="2dp" android:paddingEnd="2dp" />
+    </LinearLayout>
+    <androidx.fragment.app.FragmentContainerView android:id="@+id/contenedor" android:layout_width="0dp" android:layout_height="0dp"
+        app:layout_constraintTop_toBottomOf="@id/botones" app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>
