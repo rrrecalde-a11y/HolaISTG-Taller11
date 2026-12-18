@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/clientesFragment" android:icon="@android:drawable/ic_menu_myplaces" android:title="@string/clientes" />
+    <item android:id="@id/proveedoresFragment" android:icon="@android:drawable/ic_menu_agenda" android:title="@string/proveedores" />
+    <item android:id="@id/productosFragment" android:icon="@android:drawable/ic_menu_sort_by_size" android:title="@string/productos" />
+</menu>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:id="@+id/nav_graph" app:startDestination="@id/clientesFragment">
+    <fragment android:id="@+id/clientesFragment" android:name="ec.istg.edu.ec.holaistg.ClientesFragment" android:label="@string/clientes" tools:layout="@layout/fragment_clientes" />
+    <fragment android:id="@+id/proveedoresFragment" android:name="ec.istg.edu.ec.holaistg.ProveedoresFragment" android:label="@string/proveedores" tools:layout="@layout/fragment_proveedores" />
+    <fragment android:id="@+id/productosFragment" android:name="ec.istg.edu.ec.holaistg.ProductosFragment" android:label="@string/productos" tools:layout="@layout/fragment_productos">
+        <action android:id="@+id/action_productos_to_detalle" app:destination="@id/detalleFragment" />
+    </fragment>
+    <fragment android:id="@+id/detalleFragment" android:name="ec.istg.edu.ec.holaistg.DetalleFragment" android:label="@string/detalle" tools:layout="@layout/fragment_detalle">
+        <argument android:name="producto" app:argType="string" />
+    </fragment>
+</navigation>
