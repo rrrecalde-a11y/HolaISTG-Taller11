@@ -1,8 +1,22 @@
-<?xml version='1.0' encoding='utf-8'?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#151318" android:padding="8dp">
-    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="#151318" android:padding="10dp" android:layout_marginBottom="4dp">
-        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Catálogo de Dispositivos" android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold" android:gravity="center" />
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/catalogoRoot" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="8dp">
+    <TextView android:id="@+id/tvTituloCatalogo" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center" android:padding="6dp" android:text="@string/titulo_catalogo"
+        android:textColor="@color/teal_dark" android:textSize="21sp" android:textStyle="bold" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/btnModo" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="@string/ver_cuadricula" android:textAllCaps="false" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"
+        android:gravity="center_vertical">
+        <EditText android:id="@+id/etNuevo" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:minHeight="48dp" android:hint="@string/pista_nuevo" android:inputType="textCapSentences"
+            android:maxLines="1" android:maxLength="60" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnAgregar" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="@string/agregar" android:textAllCaps="false" />
     </LinearLayout>
-    <ListView android:id="@+id/lvDispositivos" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:divider="#625E66" android:dividerHeight="1dp" android:clipToPadding="false" android:paddingBottom="4dp" />
-    <Button android:id="@+id/btnLibros" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="10dp" android:background="#353239" android:backgroundTint="@null" app:backgroundTint="@null" android:text="Ver libros" android:textAllCaps="false" android:textColor="#FFFFFF" android:textSize="15sp" android:textStyle="normal" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvDispositivos" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" android:clipToPadding="false" android:paddingBottom="4dp" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/btnLibros" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="@string/ver_libros_catalogo" android:textAllCaps="false" />
 </LinearLayout>

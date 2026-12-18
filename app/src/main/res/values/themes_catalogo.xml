@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.HolaISTG.Catalogo" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">#166652</item>
+        <item name="colorPrimaryVariant">#12443A</item>
+        <item name="colorSecondary">#98601B</item>
+    </style>
+</resources>
