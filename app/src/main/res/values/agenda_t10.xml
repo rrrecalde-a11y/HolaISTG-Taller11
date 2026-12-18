@@ -1,0 +1,15 @@
+<resources>
+    <string name="agenda_contador">Agenda de estudio · %1$d</string>
+    <string name="agenda_error">Ingrese una actividad</string>
+    <string name="agenda_repetida">Esta actividad ya existe</string>
+    <string name="agenda_seleccion">Actividad seleccionada: %1$s</string>
+    <string name="agenda_quitar">¿Eliminar esta actividad?</string>
+    <string name="agenda_si">Eliminar</string>
+    <string-array name="agenda_inicio">
+        <item>Comprar materiales de estudio</item>
+        <item>Preparar exposición de redes</item>
+        <item>Revisar tareas de inglés</item>
+    </string-array>
+    <string name="t10_borrada">Actividad eliminada</string>
+    <string name="t10_deshacer">Deshacer</string>
+</resources>
